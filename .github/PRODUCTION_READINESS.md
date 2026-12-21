@@ -14,7 +14,7 @@ Required evidence:
 
 Evidence (commands, CI link, coverage, exceptions):
 
-> Add evidence here.
+> COCO / apps/coco only. Local python3 test.py --browser passed with Chromium 158 at 390×844. Synthetic microphone to approval, original playback control, reply and worksheet. API tests checked authentication, invalid day, duplicate UUID, author-only correction, audio bytes, missing speech dependency and agent output. No CI run, real ASR, physical iPhone, timeout or full recovery evidence.
 
 ## 2. Observability
 
@@ -29,7 +29,7 @@ Required evidence:
 
 Evidence (dashboards, alerts, sample sanitized event, owner):
 
-> Add evidence here.
+> COCO stdout event examples {"event":"transcription_failed"} and {"event":"worksheet_updated"}. Request IDs, timing and status only. /health reports service and CLI presence. No dashboards or assigned alert owner. Stop local processes and revoke test keys for containment.
 
 ## 3. Data, privacy, and PII
 
@@ -48,17 +48,17 @@ Required evidence:
 
 Data-flow summary and evidence:
 
-> Data source → processing → storage → subprocessors → output → retention/deletion.
+> COCO test only. Voice, text and wellness fields are sensitive. Local private drafts in IndexedDB. Explicit share sends approved copy to loopback Python server, private filesystem and optional local Whisper/ffmpeg, then read-only worksheet snapshots plus speaker corrections. No cloud processor. Bearer credentials in local access.json. Keep synthetic data only, remove site data, exports and test directory after run per apps/coco/README.md. No app encryption, enforced expiry, scoped agent identities, audit trail for individual access, incident owner, hosted TLS or consent withdrawal yet.
 
 ## Release decision
 
 - [ ] PASS — all required controls have evidence.
 - [ ] EXCEPTION — named owner, written risk acceptance, compensating control, and expiry date are recorded.
-- [ ] BLOCKED — do not merge or deploy.
+- [x] BLOCKED — do not merge or deploy.
 
-Owner:
+Owner: Unassigned • COCO review branch only
 
-Review date:
+Review date: 2026-12-21
 
 Exception expiry (if any):
 
